@@ -1233,7 +1233,7 @@
     window.addEventListener('load', function () { setTimeout(go, 50); });
 })();
 
-/* Campaign metrics: anonymous totals on our own server (Archon, archon.delteris.com).
+/* Campaign metrics: anonymous totals on our own server (Metris, beacons to c.delteris.com).
    Sends only the event, the page path and the link's utm_* tags. No cookies, no
    storage written, no IDs, no full URL. Whether the page was reached from outside
    the site is worked out here and sent as the "arrival" and "arrival-human"
@@ -1271,8 +1271,8 @@
     }
     // Arrival: the page was reached from outside the site (another site, an e-mail,
     // a typed or bookmarked address), not by a link on the site, a reload or
-    // back/forward. Archon counts these as estimated sessions. Of the referrer only
-    // the site's domain is sent, and only on untagged arrivals (Archon's
+    // back/forward. Metris counts these as estimated sessions. Of the referrer only
+    // the site's domain is sent, and only on untagged arrivals (Metris's
     // "Where arrivals came from"); its page and URL never leave the browser.
     var refHost = '';
     try { refHost = document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; } catch (e) {}
@@ -1304,7 +1304,7 @@
     // Human confirmation: one real gesture (wheel, pointer move/press, touch, key) at
     // least 3 s after load, while the page is visible. Mail scanners (Safe Links,
     // Mimecast, Proofpoint) load the page and run this script but don't use it, so
-    // Archon counts a visit as verified only when this arrives. Sends the event name
+    // Metris counts a visit as verified only when this arrives. Sends the event name
     // only; nothing about the gesture itself.
     var HUMAN_MS = 3000, gestures = ['wheel', 'pointermove', 'pointerdown', 'touchstart', 'keydown'];
     function now() { return window.performance ? performance.now() : HUMAN_MS; }
@@ -1314,7 +1314,7 @@
         if (now() < HUMAN_MS) return;
         gestures.forEach(function (g) { window.removeEventListener(g, onGesture, true); });
         send('human');
-        // Same page view was an arrival: lets Archon count verified arrivals
+        // Same page view was an arrival: lets Metris count verified arrivals
         // without linking the two beacons.
         if (arrival) send('arrival-human', arrivalInfo);
     }

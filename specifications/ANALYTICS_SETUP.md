@@ -1,13 +1,14 @@
 # Analytics — delteris.com
 
 Decided 22 Oct 2026: **in-house campaign analytics**, no Plausible / Umami / Cloudflare / GA.
-Anonymous daily totals on our own EU server (Archon, repo `Delteris/Archon`, dashboard
-https://archon.delteris.com → Email campaigns / Website, behind login + 2FA). No cookies, no storage on the visitor's device, no IPs, no profiles,
+Anonymous daily totals on our own EU server (Metris, repo `Delteris/Metris`, an add-on on the Archon server since
+Archon 4.0, Nov 2026; dashboard https://metris.delteris.com → Email campaigns / Website, reachable only through the
+Archon VPN). Beacons go to the public host `c.delteris.com`, which accepts only `POST /c`. No cookies, no storage on the visitor's device, no IPs, no profiles,
 so no consent banner. Privacy policy §2 and §3.4 (EN/ES/PT) describe it.
 
 ## How it works
 
-- `docs/_config.yml` → `metrics_endpoint: "https://archon.delteris.com/c"` (blank = off). Archon allows beacons only
+- `docs/_config.yml` → `metrics_endpoint: "https://c.delteris.com/c"` (blank = off). Metris allows beacons only
   from the origins in its `METRICS_ALLOWED_ORIGINS` (default `https://delteris.com,https://www.delteris.com`).
 - `_layouts/default.html` emits `<meta name="metrics-endpoint">` on every page except `noindex` ones (404).
 - The last block of `docs/main.js` sends beacons with `navigator.sendBeacon` (fetch keepalive as fallback):
@@ -30,7 +31,7 @@ so no consent banner. Privacy policy §2 and §3.4 (EN/ES/PT) describe it.
 - Skipped entirely when `navigator.webdriver` is set (automation). The server drops visits under 1 s, `human`
   under 3 s, foreign origins and anything that fails its field allowlist, and **flags** (stores, but never counts as
   verified) bot user agents, beacons from cloud / hosting / mail-security networks (Microsoft Safe Links, Mimecast,
-  Proofpoint, AWS, …) and several links of one campaign opened from one address within 2 s. Archon shows raw and
+  Proofpoint, AWS, …) and several links of one campaign opened from one address within 2 s. Metris shows raw and
   verified side by side; compare campaigns and A/B variants on **verified**.
 
 ## Tagging links
