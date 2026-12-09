@@ -8,7 +8,7 @@ title: "Atlas 1.3: ¿Podemos Soldar Esta Obra? Comprobación de Proyecto, Dibujo
 heading: "Atlas 1.3: ¿podemos soldar esta obra?"
 description: "Atlas 1.3 trae la Comprobación de proyecto: enumere las uniones que necesita una obra y vea qué WPQR y qué WPS cubren cada una, y qué soldadores están homologados para soldarla. Además, dibujos de uniones en la WPS, un mapa de cobertura, un código QR en la tarjeta del soldador, y operadores de soldeo y personal de END."
 summary: "Comprobación de proyecto: las uniones que necesita una obra, comprobadas contra los WPQR y las homologaciones de soldadores que ya guarda en Atlas. Además, dibujos de uniones en la WPS, un mapa de cobertura, un código QR en la tarjeta del soldador, y operadores de soldeo y personal de END."
-image: "/static/DelterisCrest.webp"
+image: "/static/updates/es/atlas-1-3-project.webp"
 chip: "Novedad en Atlas 1.3: Comprobación de proyecto, ¿podemos soldar esta obra?"
 en_url: "/atlas/updates/1-3/"
 pt_url: "/pt/atlas/updates/1-3/"
@@ -48,6 +48,13 @@ Abra una unión para ver por qué: qué WPQR cubre cada proceso y qué WPS se ap
 
 **Un equipo puede soldarla.** Una unión de dos procesos a menudo se reparte: un soldador hace la raíz en TIG y otro el relleno en MAG. Cuando ningún soldador tiene los dos, Atlas comprueba cada parte por separado y muestra quién puede soldarla: *141 raíz: Tiago · 135 relleno: Marco*. La unión queda Lista cuando cada parte tiene a alguien.
 
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Ampliar: un proyecto con una unión abierta">
+        <img src="/static/updates/es/atlas-1-3-project.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="El proyecto Recipiente a presión V-101: 12 uniones con su estado, WPQR y número de soldadores homologados, y la unión J-01 abierta: Listo, 135 sobre MER-WPQR-2401, las WPS sobre ese WPQR, el dibujo de la unión y seis soldadores con sus fechas de validez y de próxima confirmación">
+    </button>
+    <figcaption>Un proyecto de doce uniones, con una abierta: el WPQR en el que se apoya, las WPS sobre ese WPQR, y quién puede soldarla.</figcaption>
+</figure>
+
 ### Planificador de uniones
 
 El **Planificador de uniones** sirve para probar una unión antes de que haya obra: la consulta de un cliente, una unión que está valorando. La respuesta se actualiza mientras escribe. Guarde las que merezcan la pena en su **Preselección**, que nadie más ve, y páselas a un proyecto cuando llegue la obra.
@@ -55,6 +62,13 @@ El **Planificador de uniones** sirve para probar una unión antes de que haya ob
 ### El informe del proyecto
 
 **Exportar** imprime el proyecto en PDF o Excel: una tabla con todas las uniones, su resultado, los WPQR y el número de soldadores homologados, y después una sección por unión con lo introducido, su dibujo, el WPQR y la WPS en los que se apoya y los soldadores que pueden soldarla. Las uniones idénticas comparten una sola sección, así que una obra de 40 uniones ocupa unas 20 páginas, no 41. El informe sale en español, inglés o portugués, con las etiquetas opcionalmente también en un segundo idioma al lado, para un cliente extranjero.
+
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Ampliar: el informe del proyecto">
+        <img src="/static/updates/es/atlas-1-3-report.webp" width="1600" height="692" loading="lazy" decoding="async" alt="La primera página del informe del proyecto: resumen y una tabla con todas las uniones, su resultado, el WPQR y el número de soldadores homologados; al lado, la sección de la J-01 con lo introducido, el dibujo de la unión, el procedimiento y los soldadores">
+    </button>
+    <figcaption>El informe del proyecto: todas las uniones en una tabla, y después una sección por unión con su dibujo y sus soldadores.</figcaption>
+</figure>
 
 ### Valores justo al borde de un límite
 
@@ -66,6 +80,13 @@ El **Mapa de cobertura** hace la misma pregunta desde el otro lado: no "¿podemo
 
 Elija **Procedimientos (WPQR)** o **Soldadores**, luego un proceso, a tope o en ángulo, chapa o tubo y, si quiere, un grupo de material o una posición. El mapa cruza el espesor con el diámetro exterior (tubo) o con la posición (chapa) y da un color a cada celda: sin cobertura, cubierto una vez, cubierto más de una vez, o lo decide una persona. Haga clic en una celda para ver qué la cubre o, en un hueco, el WPQR más cercano y lo que queda fuera. Las franjas se cortan en los límites que indica su propia biblioteca, y las franjas que no cambian nada se unen, para que el mapa siga siendo legible. Puede exportarlo en Excel o PDF.
 
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Ampliar: el mapa de cobertura">
+        <img src="/static/updates/es/atlas-1-3-coverage-map.webp" width="1600" height="638" loading="lazy" decoding="async" alt="Mapa de cobertura del proceso 135, a tope en chapa: franjas de espesor frente a las posiciones PA, PB, PC, PF y H-L045, cada celda sin cobertura, cubierta una vez o cubierta más de una vez; la celda PF, 30–40 mm, está seleccionada y muestra que no está cubierta, con el WPQR más cercano, MER-WPQR-2401, y por qué">
+    </button>
+    <figcaption>Proceso 135 en chapa, espesor frente a posición. Un hueco seleccionado: el WPQR más cercano y lo que queda fuera.</figcaption>
+</figure>
+
 ## Dibujos de uniones {#dibujos}
 
 Atlas ahora dibuja uniones: un dibujo limpio hecho a partir de los valores que introduce, actualizado mientras escribe. Es el mismo dibujo en la Comprobación de proyecto, en una WPS y en su formulario impreso.
@@ -74,6 +95,13 @@ Atlas ahora dibuja uniones: un dibujo limpio hecho a partir de los valores que i
 - **Pasadas tal como las suelda.** Raíz, relleno y peinado definidos pasada a pasada, y soldaduras por los dos lados (exterior e interior, en tubo), cada una con sus pasadas.
 - **Solo se acota lo que ha introducido.** Una cota que no ha dado no aparece, así que el dibujo nunca muestra un número que usted no eligió.
 - **Milímetros o pulgadas**, dibujo a dibujo.
+
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Ampliar: el editor de uniones">
+        <img src="/static/updates/es/atlas-1-3-joint-editor.webp" width="1400" height="770" loading="lazy" decoding="async" alt="El editor de la unión J-07, una unión a tope en tubo de 10 mm de espesor y 114,3 mm de diámetro exterior en la posición H-L045: pestañas Tiradores y Valores, partes que elegir (Montaje, Pieza A, Pieza B, Bisel) y el dibujo con un bisel de 60°, una separación de 2 mm y tres pasadas numeradas, 141 en la raíz y 135 en las pasadas 2 y 3">
+    </button>
+    <figcaption>Arrastre los tiradores o escriba los valores: el dibujo los sigue, pasada a pasada.</figcaption>
+</figure>
 
 **En la WPS.** Una WPS redactada en Atlas lleva el dibujo de su unión, hecho a partir de sus propios valores, e **Imprimir formulario** lo imprime en el recuadro del croquis. Los dibujos que reutiliza se guardan en **Biblioteca → Uniones**, que muestra las WPS en las que se usa cada uno.
 
@@ -92,6 +120,13 @@ La tarjeta del soldador impresa lleva ahora un código QR. Una tarjeta solo es c
 - **Quién puede abrirla lo decide usted**, en **Configuración → Panel de cualificaciones → Código QR en la tarjeta**: una página de estado pública (la opción por defecto, para un encargado o el inspector de un cliente con la tarjeta en la mano), requiere sesión (el código abre a la persona en Atlas, solo para sus usuarios), o desactivado (no se imprime ningún código).
 - **¿Una tarjeta perdida?** **Nuevo código QR**, en la página de la persona, sustituye su código, y todas las tarjetas impresas antes dejan de abrirse.
 - La página de la persona, el panel de cualificaciones y la página que hay detrás del código caben en la pantalla de un móvil, así que la pregunta "¿quién está homologado para esta WPS?" puede responderse junto a la pieza.
+
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Ampliar: la tarjeta del soldador y su código QR">
+        <img src="/static/updates/es/atlas-1-3-pass-qr.webp" width="1600" height="768" loading="lazy" decoding="async" alt="La tarjeta del soldador impresa de Andrés Cuenca, A3001, con dos homologaciones ISO 9606-1 (135 y 141) y un código QR; al lado, la página que abre el código en el móvil: las mismas homologaciones, cada una marcada como vigente, con el estado de hoy">
+    </button>
+    <figcaption>La tarjeta impresa y la página que abre su código QR en el móvil: las mismas homologaciones, con el estado de hoy.</figcaption>
+</figure>
 
 ## Operadores de soldeo y personal de END {#operadores}
 

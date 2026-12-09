@@ -8,7 +8,7 @@ title: "Atlas 1.3: Can We Weld This Job? Project Check, Joint Drawings and More 
 heading: "Atlas 1.3: can we weld this job?"
 description: "Atlas 1.3 brings Project check: list the joints a job needs and see which WPQR and WPS cover each one and which welders are qualified to weld it. Plus joint drawings on the WPS, a coverage map, a QR code on the welder pass, and welding operators and NDT personnel."
 summary: "Project check: the joints a job needs, checked against the WPQRs and welder qualifications you already keep in Atlas. Plus joint drawings on the WPS, a coverage map, a QR code on the welder pass, and welding operators and NDT personnel."
-image: "/static/DelterisCrest.webp"
+image: "/static/updates/atlas-1-3-project.webp"
 chip: "New in Atlas 1.3: Project check, can we weld this job?"
 en_url: "/atlas/updates/1-3/"
 pt_url: "/pt/atlas/updates/1-3/"
@@ -48,6 +48,12 @@ Open a joint to see why: which WPQR covers each process and which WPS stand on t
 
 **A team can weld it.** A joint of two processes is often split: one welder lays the TIG root, another the MAG fill. When no single welder holds both, Atlas checks each part on its own and lists who can weld it: *141 root: Tiago · 135 fill: Marco*. The joint is Ready when every part has someone.
 
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Zoom: Project check, a project with a joint open">
+        <img src="/static/updates/atlas-1-3-project.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The Pressure vessel V-101 project: 12 joints with their status, WPQR and number of qualified welders, and J-01 Shell longitudinal seam open: Ready, 135 on MER-WPQR-2401, the WPS on that WPQR, its joint drawing, and six welders with their valid-until and next confirmation dates">
+    </button>
+    <figcaption>A project of twelve joints, with one open: the WPQR it rests on, the WPS on that WPQR, and who can weld it.</figcaption>
+</figure>
 
 ### Joint planner
 
@@ -57,6 +63,12 @@ The **Joint planner** is for trying a joint before there is a job: a client's en
 
 **Export** prints the project as a PDF or an Excel file: a table of every joint with its result, WPQRs and number of qualified welders, then a section per joint with what was entered, its drawing, the WPQR and WPS it rests on and the welders who can weld it. Identical joints share one section, so a 40-joint job is about 20 pages, not 41. The report prints in English, Portuguese or Spanish, with the labels optionally in a second language beside them for a foreign client.
 
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Zoom: the project report">
+        <img src="/static/updates/atlas-1-3-report.webp" width="1600" height="692" loading="lazy" decoding="async" alt="Page 1 of the project report: summary and a table of every joint with its result, WPQR and number of qualified welders; beside it, the section for J-01 with what was entered, its joint drawing, the procedure and the welders">
+    </button>
+    <figcaption>The project report: every joint in one table, then a section per joint with its drawing and its welders.</figcaption>
+</figure>
 
 ### Values just past a limit
 
@@ -68,6 +80,12 @@ The **Coverage map** asks the same question from the other side: not "can we wel
 
 Pick **Procedures (WPQRs)** or **Welders**, then a process, butt or fillet, plate or pipe, and optionally a material group or position. The map lays out thickness against outside diameter (pipe) or against position (plate), and colours each cell: not covered, covered once, covered more than once, or a person to judge. Click a cell to see what covers it, or, for a gap, the closest WPQR and what falls outside it. The bands are cut at the limits your own library states, and bands that change nothing are joined, so the map stays readable. Export it as Excel or PDF.
 
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Zoom: the coverage map">
+        <img src="/static/updates/atlas-1-3-coverage-map.webp" width="1600" height="638" loading="lazy" decoding="async" alt="Coverage map for process 135, butt welds on plate: thickness bands against positions PA, PB, PC, PF and H-L045, each cell coloured not covered, covered once or covered more than once; the PF, 30–40 mm cell is picked and shows it is not covered, with the closest WPQR, MER-WPQR-2401, and why">
+    </button>
+    <figcaption>Process 135 on plate, thickness against position. A gap is picked: the closest WPQR and what falls outside it.</figcaption>
+</figure>
 
 ## Joint drawings
 
@@ -78,10 +96,16 @@ Atlas now draws joints: a clean drawing built from the values you enter, updated
 - **Only what you entered is dimensioned.** A dimension you haven't given isn't labelled, so the drawing never shows a number you didn't choose.
 - **Millimetres or inches**, per drawing.
 
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Zoom: the joint editor">
+        <img src="/static/updates/atlas-1-3-joint-editor.webp" width="1400" height="765" loading="lazy" decoding="async" alt="The joint editor for J-07, a pipe butt joint 9 mm thick and 114.3 mm in outside diameter in position H-L045: Handles and Values tabs, parts to pick (Fit, Member A, Member B, Groove), and the drawing with a 60° groove, a 2 mm gap and three numbered runs, 141 for the root and 135 for runs 2 and 3">
+    </button>
+    <figcaption>Drag the handles or type the values: the drawing follows, run by run.</figcaption>
+</figure>
+
 **On the WPS.** A WPS written in Atlas carries its joint drawing, made from its own values, and **Print form** prints it in the sketch box. Drawings you reuse are kept in **Library → Joints**, which shows the WPSs each one is drawn into.
 
 **A WPS from a drawing.** **New WPS** can now start from the joint: draw it, or pick one of yours, and the joint type, thickness, position, backing and passes are filled in. It's the other way round from importing a WPS.
-
 
 ## Edit a WPS together
 
@@ -97,6 +121,12 @@ The printed welder pass now carries a QR code. A pass is only true on the day it
 - **A lost pass?** **New QR code** on the person's page replaces their code, and every pass printed before stops opening.
 - The person's page, the qualification board and the page behind the code all fit a phone screen, so "who is qualified for this WPS?" can be answered at the joint.
 
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Zoom: the welder pass and its QR code">
+        <img src="/static/updates/atlas-1-3-pass-qr.webp" width="1600" height="768" loading="lazy" decoding="async" alt="The printed welder pass for Aaron Webb, A3001, with two ISO 9606-1 qualifications (135 and 141) and a QR code; beside it, the phone page the code opens: the same qualifications, each marked Valid, with the status as of today">
+    </button>
+    <figcaption>The printed pass and the page its QR code opens on a phone: the same qualifications, with today's status.</figcaption>
+</figure>
 
 ## Welding operators and NDT personnel
 

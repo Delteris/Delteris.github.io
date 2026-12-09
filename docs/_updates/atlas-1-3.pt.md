@@ -8,7 +8,7 @@ title: "Atlas 1.3: Conseguimos Soldar Esta Obra? Verificação de Projeto, Desen
 heading: "Atlas 1.3: conseguimos soldar esta obra?"
 description: "O Atlas 1.3 traz a Verificação de projeto: liste as juntas de que uma obra precisa e veja que WPQR e que WPS cobrem cada uma, e que soldadores estão qualificados para a soldar. E ainda desenhos de juntas na WPS, um mapa de cobertura, um código QR no cartão do soldador, e operadores de soldadura e pessoal de END."
 summary: "Verificação de projeto: as juntas de que uma obra precisa, verificadas contra os WPQR e as qualificações de soldadores que já guarda no Atlas. E ainda desenhos de juntas na WPS, um mapa de cobertura, um código QR no cartão do soldador, e operadores de soldadura e pessoal de END."
-image: "/static/DelterisCrest.webp"
+image: "/static/updates/pt/atlas-1-3-project.webp"
 chip: "Novo no Atlas 1.3: Verificação de projeto, conseguimos soldar esta obra?"
 en_url: "/atlas/updates/1-3/"
 pt_url: "/pt/atlas/updates/1-3/"
@@ -48,6 +48,13 @@ Abra uma junta para ver porquê: que WPQR cobre cada processo e que WPS assentam
 
 **Uma equipa pode soldá-la.** Uma junta com dois processos é muitas vezes dividida: um soldador faz a raiz em TIG, outro o enchimento em MAG. Quando nenhum soldador tem os dois, o Atlas verifica cada parte por si e mostra quem a pode soldar: *141 raiz: Tiago · 135 enchimento: Marco*. A junta fica Pronta quando cada parte tem alguém.
 
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Ampliar: um projeto com uma junta aberta">
+        <img src="/static/updates/pt/atlas-1-3-project.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="O projeto Reservatório sob pressão V-101: 12 juntas com o seu estado, WPQR e número de soldadores qualificados, e a junta J-01 aberta: Pronto, 135 sobre o MER-WPQR-2401, as WPS sobre esse WPQR, o desenho da junta e seis soldadores com as datas de validade e da próxima confirmação">
+    </button>
+    <figcaption>Um projeto de doze juntas, com uma aberta: o WPQR em que assenta, as WPS sobre esse WPQR, e quem a pode soldar.</figcaption>
+</figure>
+
 ### Planeador de juntas
 
 O **Planeador de juntas** serve para experimentar uma junta antes de haver obra: o pedido de um cliente, uma junta que está a ponderar. A resposta atualiza-se enquanto escreve. Guarde as que valem a pena na sua **Lista curta**, que mais ninguém vê, e passe-as para um projeto quando a obra chegar.
@@ -55,6 +62,13 @@ O **Planeador de juntas** serve para experimentar uma junta antes de haver obra:
 ### O relatório do projeto
 
 **Exportar** imprime o projeto em PDF ou Excel: uma tabela com todas as juntas, o resultado, os WPQR e o número de soldadores qualificados, e depois uma secção por junta com o que foi introduzido, o seu desenho, o WPQR e a WPS em que assenta e os soldadores que a podem soldar. Juntas iguais partilham uma só secção, por isso uma obra de 40 juntas fica com cerca de 20 páginas, e não 41. O relatório sai em português, inglês ou espanhol, com as etiquetas opcionalmente numa segunda língua ao lado, para um cliente estrangeiro.
+
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Ampliar: o relatório do projeto">
+        <img src="/static/updates/pt/atlas-1-3-report.webp" width="1600" height="692" loading="lazy" decoding="async" alt="A primeira página do relatório do projeto: resumo e uma tabela com todas as juntas, o resultado, o WPQR e o número de soldadores qualificados; ao lado, a secção da J-01 com o que foi introduzido, o desenho da junta, o procedimento e os soldadores">
+    </button>
+    <figcaption>O relatório do projeto: todas as juntas numa tabela, e depois uma secção por junta com o desenho e os soldadores.</figcaption>
+</figure>
 
 ### Valores mesmo à beira de um limite
 
@@ -66,6 +80,13 @@ O **Mapa de cobertura** faz a mesma pergunta pelo outro lado: não "conseguimos 
 
 Escolha **Procedimentos (WPQR)** ou **Soldadores**, depois um processo, topo a topo ou de ângulo, chapa ou tubo e, se quiser, um grupo de material ou uma posição. O mapa cruza a espessura com o diâmetro exterior (tubo) ou com a posição (chapa) e dá uma cor a cada célula: sem cobertura, coberto uma vez, coberto mais de uma vez, ou uma pessoa decide. Clique numa célula para ver o que a cobre ou, numa falha, o WPQR mais próximo e o que fica de fora. As faixas são cortadas nos limites que a sua própria biblioteca indica, e as faixas que não mudam nada são juntadas, para o mapa se manter legível. Pode exportá-lo em Excel ou PDF.
 
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Ampliar: o mapa de cobertura">
+        <img src="/static/updates/pt/atlas-1-3-coverage-map.webp" width="1600" height="638" loading="lazy" decoding="async" alt="Mapa de cobertura do processo 135, topo a topo em chapa: faixas de espessura contra as posições PA, PB, PC, PF e H-L045, cada célula sem cobertura, coberta uma vez ou coberta mais de uma vez; a célula PF, 30–40 mm, está selecionada e mostra que não está coberta, com o WPQR mais próximo, MER-WPQR-2401, e porquê">
+    </button>
+    <figcaption>Processo 135 em chapa, espessura contra posição. Uma falha selecionada: o WPQR mais próximo e o que fica de fora.</figcaption>
+</figure>
+
 ## Desenhos de juntas {#desenhos}
 
 O Atlas passa a desenhar juntas: um desenho limpo feito a partir dos valores que introduz, atualizado enquanto escreve. É o mesmo desenho na Verificação de projeto, numa WPS e no seu formulário impresso.
@@ -74,6 +95,13 @@ O Atlas passa a desenhar juntas: um desenho limpo feito a partir dos valores que
 - **Passes tal como os solda.** Raiz, enchimento e acabamento definidos passe a passe, e soldaduras pelos dois lados (exterior e interior, em tubo), cada uma com os seus passes.
 - **Só é cotado o que introduziu.** Uma cota que não deu não aparece, por isso o desenho nunca mostra um número que não escolheu.
 - **Milímetros ou polegadas**, desenho a desenho.
+
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Ampliar: o editor de juntas">
+        <img src="/static/updates/pt/atlas-1-3-joint-editor.webp" width="1400" height="770" loading="lazy" decoding="async" alt="O editor da junta J-07, uma junta topo a topo em tubo com 9 mm de espessura e 114,3 mm de diâmetro exterior na posição H-L045: separadores Pegas e Valores, partes a escolher (Montagem, Peça A, Peça B, Chanfro) e o desenho com um chanfro de 60°, uma folga de 2 mm e três passes numerados, 141 na raiz e 135 nos passes 2 e 3">
+    </button>
+    <figcaption>Arraste as pegas ou escreva os valores: o desenho acompanha, passe a passe.</figcaption>
+</figure>
 
 **Na WPS.** Uma WPS escrita no Atlas leva o desenho da sua junta, feito a partir dos seus próprios valores, e **Imprimir formulário** imprime-o no quadro do esboço. Os desenhos que reutiliza ficam em **Biblioteca → Juntas**, que mostra as WPS em que cada um foi usado.
 
@@ -92,6 +120,13 @@ O cartão do soldador impresso passa a ter um código QR. Um cartão só é verd
 - **Quem a pode abrir é decisão sua**, em **Definições → Quadro de qualificações → Código QR no cartão**: uma página de estado pública (a predefinição, para um encarregado ou o inspetor de um cliente com o cartão na mão), requer sessão (o código abre a pessoa no Atlas, só para os seus utilizadores), ou desligado (não é impresso nenhum código).
 - **Um cartão perdido?** **Novo código QR**, na página da pessoa, substitui o código dela, e todos os cartões impressos antes deixam de abrir.
 - A página da pessoa, o quadro de qualificações e a página por trás do código cabem no ecrã de um telemóvel, por isso a pergunta "quem está qualificado para esta WPS?" pode ter resposta junto à peça.
+
+<figure class="app-figure app-figure-wide update-figure">
+    <button type="button" class="app-figure-frame app-figure-zoom" data-zoomable aria-label="Ampliar: o cartão do soldador e o seu código QR">
+        <img src="/static/updates/pt/atlas-1-3-pass-qr.webp" width="1600" height="768" loading="lazy" decoding="async" alt="O cartão do soldador impresso de André Cunha, A3001, com duas qualificações ISO 9606-1 (135 e 141) e um código QR; ao lado, a página que o código abre no telemóvel: as mesmas qualificações, cada uma marcada como válida, com o estado de hoje">
+    </button>
+    <figcaption>O cartão impresso e a página que o código QR abre no telemóvel: as mesmas qualificações, com o estado de hoje.</figcaption>
+</figure>
 
 ## Operadores de soldadura e pessoal de END {#operadores}
 
